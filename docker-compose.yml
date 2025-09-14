@@ -1,0 +1,12 @@
+services:
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "7860:7860"
+    container_name: container_frontend
+    environment:
+      - FRONTEND_IP=0.0.0.0
+      - FRONTEND_PORT=7860
+    restart: unless-stopped  
